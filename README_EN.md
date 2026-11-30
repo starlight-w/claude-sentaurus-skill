@@ -4,6 +4,8 @@
 
 Current version: `v0.2.1`
 
+Note that this skill requires Claude to be deployed on a system where the Sentaurus software is installed, directly reading the local manual and example library programs. Due to insufficient quota, updates to this skill are indefinitely suspended. This is intended as a starting point, and hopefully, it will inspire others to open-source more powerful skills.
+
 This skill was created and organized with the help of **Claude Code**. Its purpose is simple: make agents less careless when working with Sentaurus TCAD.
 
 It is built first for Claude Code's Skills mechanism. You can also use it as plain Markdown instructions or project knowledge in Claude.ai, OpenAI Codex, OpenCode, OpenClaw, or any agent environment that can read custom instructions.
